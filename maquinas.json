@@ -1,0 +1,34 @@
+[
+  {
+    "id": 4,
+    "nome": "Colheitadeira 1",
+    "tipo": "Colheitadeira",
+    "marca": "John Deere",
+    "modelo": "S790",
+    "ano": 2026
+  },
+  {
+    "id": 5,
+    "nome": "Trator Fazenda",
+    "tipo": "Trator",
+    "marca": "John Deere",
+    "modelo": "6190J",
+    "ano": 2022
+  },
+  {
+    "id": 6,
+    "nome": "Pulverizador Principal",
+    "tipo": "Pulverizador Automotriz",
+    "marca": "Jacto",
+    "modelo": "Uniport 3030 Vortex",
+    "ano": 2026
+  },
+  {
+    "id": 7,
+    "nome": "Trator NH 1",
+    "tipo": "Trator",
+    "marca": "New Holland",
+    "modelo": "T9",
+    "ano": 2026
+  }
+]

@@ -1,0 +1,883 @@
+{
+  "criada_em": "2026-12-08T22:29:49",
+  "filtro": "Período: 01/09/2026 a 30/10/2026",
+  "quantidade_registros": 114,
+  "maquinas": [
+    {
+      "codigo": 4,
+      "nome": "Colheitadeira 1",
+      "quantidade_registros": 19,
+      "estatisticas": {
+        "horas": {
+          "total": 124.0,
+          "media": 6.526315789473684,
+          "minimo": 4.0,
+          "maximo": 9.0
+        },
+        "combustivel": {
+          "total": 2317.0,
+          "media": 121.94736842105263,
+          "minimo": 68.0,
+          "maximo": 191.0
+        },
+        "area": {
+          "total": 486.0,
+          "media": 25.57894736842105,
+          "minimo": 12.0,
+          "maximo": 43.0
+        }
+      }
+    },
+    {
+      "codigo": 5,
+      "nome": "Trator Fazenda",
+      "quantidade_registros": 45,
+      "estatisticas": {
+        "horas": {
+          "total": 272.0,
+          "media": 6.044444444444444,
+          "minimo": 3.0,
+          "maximo": 9.0
+        },
+        "combustivel": {
+          "total": 3122.0,
+          "media": 69.37777777777778,
+          "minimo": 30.0,
+          "maximo": 124.0
+        },
+        "area": {
+          "total": 1748.0,
+          "media": 38.84444444444444,
+          "minimo": 17.0,
+          "maximo": 79.0
+        }
+      }
+    },
+    {
+      "codigo": 6,
+      "nome": "Pulverizador Principal",
+      "quantidade_registros": 50,
+      "estatisticas": {
+        "horas": {
+          "total": 309.0,
+          "media": 6.18,
+          "minimo": 3.0,
+          "maximo": 9.0
+        },
+        "combustivel": {
+          "total": 3805.0,
+          "media": 76.1,
+          "minimo": 30.0,
+          "maximo": 135.0
+        },
+        "area": {
+          "total": 6649.0,
+          "media": 132.98,
+          "minimo": 47.0,
+          "maximo": 242.0
+        }
+      }
+    }
+  ],
+  "resultado_formatado": "ANÁLISE DE MÁQUINAS AGRÍCOLAS\nPeríodo: 01/09/2026 a 30/10/2026\nRegistros analisados: 114\n\nMáquina 4 - Colheitadeira 1 | Registros: 19\n  Horas trabalhadas (h): total=124.00 | média=6.53 | mínimo=4.00 | máximo=9.00\n  Combustível consumido (L): total=2317.00 | média=121.95 | mínimo=68.00 | máximo=191.00\n  Área trabalhada (ha): total=486.00 | média=25.58 | mínimo=12.00 | máximo=43.00\n\nMáquina 5 - Trator Fazenda | Registros: 45\n  Horas trabalhadas (h): total=272.00 | média=6.04 | mínimo=3.00 | máximo=9.00\n  Combustível consumido (L): total=3122.00 | média=69.38 | mínimo=30.00 | máximo=124.00\n  Área trabalhada (ha): total=1748.00 | média=38.84 | mínimo=17.00 | máximo=79.00\n\nMáquina 6 - Pulverizador Principal | Registros: 50\n  Horas trabalhadas (h): total=309.00 | média=6.18 | mínimo=3.00 | máximo=9.00\n  Combustível consumido (L): total=3805.00 | média=76.10 | mínimo=30.00 | máximo=135.00\n  Área trabalhada (ha): total=6649.00 | média=132.98 | mínimo=47.00 | máximo=242.00\n\nMédias calculadas por registro do CSV; períodos incluem as duas datas.",
+  "registros": [
+    {
+      "data": "2026-09-01",
+      "maquina_id": 4,
+      "horas": 9.0,
+      "combustivel": 147.0,
+      "area": 37.0
+    },
+    {
+      "data": "2026-09-01",
+      "maquina_id": 6,
+      "horas": 9.0,
+      "combustivel": 131.0,
+      "area": 242.0
+    },
+    {
+      "data": "2026-09-03",
+      "maquina_id": 4,
+      "horas": 6.0,
+      "combustivel": 99.0,
+      "area": 22.0
+    },
+    {
+      "data": "2026-09-03",
+      "maquina_id": 4,
+      "horas": 5.0,
+      "combustivel": 84.0,
+      "area": 24.0
+    },
+    {
+      "data": "2026-09-03",
+      "maquina_id": 6,
+      "horas": 6.0,
+      "combustivel": 63.0,
+      "area": 106.0
+    },
+    {
+      "data": "2026-09-03",
+      "maquina_id": 6,
+      "horas": 4.0,
+      "combustivel": 59.0,
+      "area": 61.0
+    },
+    {
+      "data": "2026-09-04",
+      "maquina_id": 4,
+      "horas": 7.0,
+      "combustivel": 116.0,
+      "area": 28.0
+    },
+    {
+      "data": "2026-09-04",
+      "maquina_id": 5,
+      "horas": 6.0,
+      "combustivel": 70.0,
+      "area": 42.0
+    },
+    {
+      "data": "2026-09-04",
+      "maquina_id": 6,
+      "horas": 8.0,
+      "combustivel": 109.0,
+      "area": 217.0
+    },
+    {
+      "data": "2026-09-05",
+      "maquina_id": 5,
+      "horas": 6.0,
+      "combustivel": 60.0,
+      "area": 52.0
+    },
+    {
+      "data": "2026-09-05",
+      "maquina_id": 6,
+      "horas": 7.0,
+      "combustivel": 89.0,
+      "area": 174.0
+    },
+    {
+      "data": "2026-09-07",
+      "maquina_id": 5,
+      "horas": 4.0,
+      "combustivel": 49.0,
+      "area": 17.0
+    },
+    {
+      "data": "2026-09-07",
+      "maquina_id": 6,
+      "horas": 7.0,
+      "combustivel": 74.0,
+      "area": 188.0
+    },
+    {
+      "data": "2026-09-08",
+      "maquina_id": 5,
+      "horas": 5.0,
+      "combustivel": 61.0,
+      "area": 27.0
+    },
+    {
+      "data": "2026-09-08",
+      "maquina_id": 6,
+      "horas": 4.0,
+      "combustivel": 42.0,
+      "area": 98.0
+    },
+    {
+      "data": "2026-09-09",
+      "maquina_id": 5,
+      "horas": 9.0,
+      "combustivel": 87.0,
+      "area": 45.0
+    },
+    {
+      "data": "2026-09-09",
+      "maquina_id": 6,
+      "horas": 7.0,
+      "combustivel": 80.0,
+      "area": 180.0
+    },
+    {
+      "data": "2026-09-10",
+      "maquina_id": 4,
+      "horas": 7.0,
+      "combustivel": 149.0,
+      "area": 30.0
+    },
+    {
+      "data": "2026-09-10",
+      "maquina_id": 5,
+      "horas": 9.0,
+      "combustivel": 124.0,
+      "area": 48.0
+    },
+    {
+      "data": "2026-09-10",
+      "maquina_id": 6,
+      "horas": 9.0,
+      "combustivel": 130.0,
+      "area": 222.0
+    },
+    {
+      "data": "2026-09-11",
+      "maquina_id": 6,
+      "horas": 7.0,
+      "combustivel": 76.0,
+      "area": 171.0
+    },
+    {
+      "data": "2026-09-12",
+      "maquina_id": 5,
+      "horas": 4.0,
+      "combustivel": 55.0,
+      "area": 33.0
+    },
+    {
+      "data": "2026-09-12",
+      "maquina_id": 6,
+      "horas": 9.0,
+      "combustivel": 94.0,
+      "area": 140.0
+    },
+    {
+      "data": "2026-09-14",
+      "maquina_id": 6,
+      "horas": 8.0,
+      "combustivel": 97.0,
+      "area": 153.0
+    },
+    {
+      "data": "2026-09-16",
+      "maquina_id": 4,
+      "horas": 9.0,
+      "combustivel": 191.0,
+      "area": 31.0
+    },
+    {
+      "data": "2026-09-16",
+      "maquina_id": 5,
+      "horas": 6.0,
+      "combustivel": 82.0,
+      "area": 32.0
+    },
+    {
+      "data": "2026-09-16",
+      "maquina_id": 6,
+      "horas": 5.0,
+      "combustivel": 73.0,
+      "area": 112.0
+    },
+    {
+      "data": "2026-09-16",
+      "maquina_id": 6,
+      "horas": 5.0,
+      "combustivel": 69.0,
+      "area": 93.0
+    },
+    {
+      "data": "2026-09-17",
+      "maquina_id": 6,
+      "horas": 6.0,
+      "combustivel": 84.0,
+      "area": 121.0
+    },
+    {
+      "data": "2026-09-18",
+      "maquina_id": 5,
+      "horas": 8.0,
+      "combustivel": 100.0,
+      "area": 62.0
+    },
+    {
+      "data": "2026-09-18",
+      "maquina_id": 6,
+      "horas": 3.0,
+      "combustivel": 45.0,
+      "area": 47.0
+    },
+    {
+      "data": "2026-09-18",
+      "maquina_id": 6,
+      "horas": 5.0,
+      "combustivel": 66.0,
+      "area": 76.0
+    },
+    {
+      "data": "2026-09-19",
+      "maquina_id": 5,
+      "horas": 3.0,
+      "combustivel": 30.0,
+      "area": 24.0
+    },
+    {
+      "data": "2026-09-19",
+      "maquina_id": 5,
+      "horas": 4.0,
+      "combustivel": 46.0,
+      "area": 35.0
+    },
+    {
+      "data": "2026-09-19",
+      "maquina_id": 6,
+      "horas": 5.0,
+      "combustivel": 51.0,
+      "area": 109.0
+    },
+    {
+      "data": "2026-09-21",
+      "maquina_id": 5,
+      "horas": 9.0,
+      "combustivel": 99.0,
+      "area": 39.0
+    },
+    {
+      "data": "2026-09-21",
+      "maquina_id": 6,
+      "horas": 6.0,
+      "combustivel": 63.0,
+      "area": 90.0
+    },
+    {
+      "data": "2026-09-23",
+      "maquina_id": 5,
+      "horas": 9.0,
+      "combustivel": 90.0,
+      "area": 79.0
+    },
+    {
+      "data": "2026-09-23",
+      "maquina_id": 6,
+      "horas": 7.0,
+      "combustivel": 104.0,
+      "area": 185.0
+    },
+    {
+      "data": "2026-09-24",
+      "maquina_id": 5,
+      "horas": 5.0,
+      "combustivel": 68.0,
+      "area": 22.0
+    },
+    {
+      "data": "2026-09-25",
+      "maquina_id": 4,
+      "horas": 6.0,
+      "combustivel": 124.0,
+      "area": 28.0
+    },
+    {
+      "data": "2026-09-25",
+      "maquina_id": 5,
+      "horas": 5.0,
+      "combustivel": 65.0,
+      "area": 35.0
+    },
+    {
+      "data": "2026-09-25",
+      "maquina_id": 5,
+      "horas": 4.0,
+      "combustivel": 48.0,
+      "area": 28.0
+    },
+    {
+      "data": "2026-09-25",
+      "maquina_id": 6,
+      "horas": 4.0,
+      "combustivel": 55.0,
+      "area": 107.0
+    },
+    {
+      "data": "2026-09-26",
+      "maquina_id": 4,
+      "horas": 6.0,
+      "combustivel": 121.0,
+      "area": 19.0
+    },
+    {
+      "data": "2026-09-26",
+      "maquina_id": 4,
+      "horas": 6.0,
+      "combustivel": 100.0,
+      "area": 25.0
+    },
+    {
+      "data": "2026-09-26",
+      "maquina_id": 5,
+      "horas": 8.0,
+      "combustivel": 96.0,
+      "area": 69.0
+    },
+    {
+      "data": "2026-09-28",
+      "maquina_id": 5,
+      "horas": 6.0,
+      "combustivel": 56.0,
+      "area": 36.0
+    },
+    {
+      "data": "2026-09-29",
+      "maquina_id": 4,
+      "horas": 9.0,
+      "combustivel": 152.0,
+      "area": 43.0
+    },
+    {
+      "data": "2026-09-29",
+      "maquina_id": 5,
+      "horas": 6.0,
+      "combustivel": 70.0,
+      "area": 27.0
+    },
+    {
+      "data": "2026-09-29",
+      "maquina_id": 6,
+      "horas": 9.0,
+      "combustivel": 135.0,
+      "area": 218.0
+    },
+    {
+      "data": "2026-09-30",
+      "maquina_id": 4,
+      "horas": 8.0,
+      "combustivel": 147.0,
+      "area": 26.0
+    },
+    {
+      "data": "2026-09-30",
+      "maquina_id": 6,
+      "horas": 8.0,
+      "combustivel": 112.0,
+      "area": 138.0
+    },
+    {
+      "data": "2026-10-01",
+      "maquina_id": 6,
+      "horas": 9.0,
+      "combustivel": 97.0,
+      "area": 222.0
+    },
+    {
+      "data": "2026-10-02",
+      "maquina_id": 4,
+      "horas": 8.0,
+      "combustivel": 161.0,
+      "area": 24.0
+    },
+    {
+      "data": "2026-10-02",
+      "maquina_id": 6,
+      "horas": 6.0,
+      "combustivel": 61.0,
+      "area": 95.0
+    },
+    {
+      "data": "2026-10-03",
+      "maquina_id": 4,
+      "horas": 9.0,
+      "combustivel": 180.0,
+      "area": 35.0
+    },
+    {
+      "data": "2026-10-03",
+      "maquina_id": 5,
+      "horas": 7.0,
+      "combustivel": 95.0,
+      "area": 30.0
+    },
+    {
+      "data": "2026-10-03",
+      "maquina_id": 6,
+      "horas": 9.0,
+      "combustivel": 96.0,
+      "area": 236.0
+    },
+    {
+      "data": "2026-10-05",
+      "maquina_id": 5,
+      "horas": 9.0,
+      "combustivel": 102.0,
+      "area": 78.0
+    },
+    {
+      "data": "2026-10-05",
+      "maquina_id": 6,
+      "horas": 7.0,
+      "combustivel": 94.0,
+      "area": 164.0
+    },
+    {
+      "data": "2026-10-06",
+      "maquina_id": 5,
+      "horas": 5.0,
+      "combustivel": 47.0,
+      "area": 33.0
+    },
+    {
+      "data": "2026-10-06",
+      "maquina_id": 6,
+      "horas": 3.0,
+      "combustivel": 30.0,
+      "area": 50.0
+    },
+    {
+      "data": "2026-10-06",
+      "maquina_id": 6,
+      "horas": 6.0,
+      "combustivel": 90.0,
+      "area": 144.0
+    },
+    {
+      "data": "2026-10-07",
+      "maquina_id": 5,
+      "horas": 7.0,
+      "combustivel": 73.0,
+      "area": 42.0
+    },
+    {
+      "data": "2026-10-07",
+      "maquina_id": 6,
+      "horas": 4.0,
+      "combustivel": 44.0,
+      "area": 109.0
+    },
+    {
+      "data": "2026-10-08",
+      "maquina_id": 4,
+      "horas": 5.0,
+      "combustivel": 93.0,
+      "area": 24.0
+    },
+    {
+      "data": "2026-10-08",
+      "maquina_id": 5,
+      "horas": 9.0,
+      "combustivel": 113.0,
+      "area": 75.0
+    },
+    {
+      "data": "2026-10-08",
+      "maquina_id": 6,
+      "horas": 4.0,
+      "combustivel": 43.0,
+      "area": 107.0
+    },
+    {
+      "data": "2026-10-09",
+      "maquina_id": 5,
+      "horas": 8.0,
+      "combustivel": 87.0,
+      "area": 56.0
+    },
+    {
+      "data": "2026-10-09",
+      "maquina_id": 6,
+      "horas": 8.0,
+      "combustivel": 81.0,
+      "area": 131.0
+    },
+    {
+      "data": "2026-10-10",
+      "maquina_id": 4,
+      "horas": 4.0,
+      "combustivel": 86.0,
+      "area": 19.0
+    },
+    {
+      "data": "2026-10-10",
+      "maquina_id": 4,
+      "horas": 4.0,
+      "combustivel": 68.0,
+      "area": 12.0
+    },
+    {
+      "data": "2026-10-10",
+      "maquina_id": 5,
+      "horas": 4.0,
+      "combustivel": 43.0,
+      "area": 30.0
+    },
+    {
+      "data": "2026-10-10",
+      "maquina_id": 6,
+      "horas": 5.0,
+      "combustivel": 65.0,
+      "area": 91.0
+    },
+    {
+      "data": "2026-10-12",
+      "maquina_id": 5,
+      "horas": 4.0,
+      "combustivel": 52.0,
+      "area": 36.0
+    },
+    {
+      "data": "2026-10-12",
+      "maquina_id": 5,
+      "horas": 6.0,
+      "combustivel": 76.0,
+      "area": 26.0
+    },
+    {
+      "data": "2026-10-12",
+      "maquina_id": 6,
+      "horas": 9.0,
+      "combustivel": 95.0,
+      "area": 219.0
+    },
+    {
+      "data": "2026-10-13",
+      "maquina_id": 5,
+      "horas": 9.0,
+      "combustivel": 112.0,
+      "area": 45.0
+    },
+    {
+      "data": "2026-10-13",
+      "maquina_id": 6,
+      "horas": 8.0,
+      "combustivel": 99.0,
+      "area": 161.0
+    },
+    {
+      "data": "2026-10-14",
+      "maquina_id": 4,
+      "horas": 6.0,
+      "combustivel": 106.0,
+      "area": 23.0
+    },
+    {
+      "data": "2026-10-14",
+      "maquina_id": 5,
+      "horas": 5.0,
+      "combustivel": 51.0,
+      "area": 39.0
+    },
+    {
+      "data": "2026-10-14",
+      "maquina_id": 6,
+      "horas": 4.0,
+      "combustivel": 53.0,
+      "area": 68.0
+    },
+    {
+      "data": "2026-10-15",
+      "maquina_id": 6,
+      "horas": 7.0,
+      "combustivel": 84.0,
+      "area": 109.0
+    },
+    {
+      "data": "2026-10-16",
+      "maquina_id": 5,
+      "horas": 5.0,
+      "combustivel": 55.0,
+      "area": 21.0
+    },
+    {
+      "data": "2026-10-16",
+      "maquina_id": 6,
+      "horas": 6.0,
+      "combustivel": 71.0,
+      "area": 125.0
+    },
+    {
+      "data": "2026-10-16",
+      "maquina_id": 6,
+      "horas": 6.0,
+      "combustivel": 61.0,
+      "area": 123.0
+    },
+    {
+      "data": "2026-10-17",
+      "maquina_id": 5,
+      "horas": 9.0,
+      "combustivel": 108.0,
+      "area": 53.0
+    },
+    {
+      "data": "2026-10-17",
+      "maquina_id": 6,
+      "horas": 4.0,
+      "combustivel": 52.0,
+      "area": 108.0
+    },
+    {
+      "data": "2026-10-19",
+      "maquina_id": 5,
+      "horas": 4.0,
+      "combustivel": 54.0,
+      "area": 25.0
+    },
+    {
+      "data": "2026-10-19",
+      "maquina_id": 6,
+      "horas": 5.0,
+      "combustivel": 70.0,
+      "area": 135.0
+    },
+    {
+      "data": "2026-10-20",
+      "maquina_id": 5,
+      "horas": 5.0,
+      "combustivel": 55.0,
+      "area": 35.0
+    },
+    {
+      "data": "2026-10-20",
+      "maquina_id": 5,
+      "horas": 6.0,
+      "combustivel": 65.0,
+      "area": 36.0
+    },
+    {
+      "data": "2026-10-20",
+      "maquina_id": 6,
+      "horas": 4.0,
+      "combustivel": 41.0,
+      "area": 109.0
+    },
+    {
+      "data": "2026-10-20",
+      "maquina_id": 6,
+      "horas": 4.0,
+      "combustivel": 51.0,
+      "area": 69.0
+    },
+    {
+      "data": "2026-10-21",
+      "maquina_id": 5,
+      "horas": 8.0,
+      "combustivel": 85.0,
+      "area": 61.0
+    },
+    {
+      "data": "2026-10-22",
+      "maquina_id": 4,
+      "horas": 6.0,
+      "combustivel": 111.0,
+      "area": 18.0
+    },
+    {
+      "data": "2026-10-22",
+      "maquina_id": 4,
+      "horas": 4.0,
+      "combustivel": 82.0,
+      "area": 18.0
+    },
+    {
+      "data": "2026-10-22",
+      "maquina_id": 5,
+      "horas": 6.0,
+      "combustivel": 55.0,
+      "area": 27.0
+    },
+    {
+      "data": "2026-10-22",
+      "maquina_id": 5,
+      "horas": 6.0,
+      "combustivel": 83.0,
+      "area": 28.0
+    },
+    {
+      "data": "2026-10-22",
+      "maquina_id": 6,
+      "horas": 5.0,
+      "combustivel": 75.0,
+      "area": 109.0
+    },
+    {
+      "data": "2026-10-24",
+      "maquina_id": 5,
+      "horas": 5.0,
+      "combustivel": 47.0,
+      "area": 32.0
+    },
+    {
+      "data": "2026-10-24",
+      "maquina_id": 6,
+      "horas": 7.0,
+      "combustivel": 79.0,
+      "area": 120.0
+    },
+    {
+      "data": "2026-10-26",
+      "maquina_id": 5,
+      "horas": 4.0,
+      "combustivel": 42.0,
+      "area": 30.0
+    },
+    {
+      "data": "2026-10-26",
+      "maquina_id": 6,
+      "horas": 6.0,
+      "combustivel": 69.0,
+      "area": 140.0
+    },
+    {
+      "data": "2026-10-27",
+      "maquina_id": 5,
+      "horas": 5.0,
+      "combustivel": 47.0,
+      "area": 43.0
+    },
+    {
+      "data": "2026-10-27",
+      "maquina_id": 6,
+      "horas": 5.0,
+      "combustivel": 54.0,
+      "area": 83.0
+    },
+    {
+      "data": "2026-10-28",
+      "maquina_id": 5,
+      "horas": 5.0,
+      "combustivel": 57.0,
+      "area": 22.0
+    },
+    {
+      "data": "2026-10-28",
+      "maquina_id": 6,
+      "horas": 4.0,
+      "combustivel": 43.0,
+      "area": 89.0
+    },
+    {
+      "data": "2026-10-29",
+      "maquina_id": 5,
+      "horas": 4.0,
+      "combustivel": 49.0,
+      "area": 31.0
+    },
+    {
+      "data": "2026-10-29",
+      "maquina_id": 5,
+      "horas": 5.0,
+      "combustivel": 49.0,
+      "area": 25.0
+    },
+    {
+      "data": "2026-10-29",
+      "maquina_id": 6,
+      "horas": 7.0,
+      "combustivel": 104.0,
+      "area": 150.0
+    },
+    {
+      "data": "2026-10-30",
+      "maquina_id": 5,
+      "horas": 6.0,
+      "combustivel": 64.0,
+      "area": 37.0
+    },
+    {
+      "data": "2026-10-30",
+      "maquina_id": 6,
+      "horas": 9.0,
+      "combustivel": 102.0,
+      "area": 135.0
+    }
+  ]
+}
